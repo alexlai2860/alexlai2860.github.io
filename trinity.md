@@ -1,5 +1,6 @@
 ---
 layout: trinity
+published: false
 permalink: /trinity/
 title: "Trinity: A Code-Driven Multi-Agent Framework for Professional Graphic Design Creation"
 ---
